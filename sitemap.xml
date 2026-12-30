@@ -1,10 +1,16 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://web246.github.io/on-phone-demo/</loc></url>
-  <url><loc>https://web246.github.io/on-phone-demo/services.html</loc></url>
-  <url><loc>https://web246.github.io/on-phone-demo/coverage.html</loc></url>
-  <url><loc>https://web246.github.io/on-phone-demo/book.html</loc></url>
-  <url><loc>https://web246.github.io/on-phone-demo/contact.html</loc></url>
-  <url><loc>https://web246.github.io/on-phone-demo/updates.html</loc></url>
-  <url><loc>https://web246.github.io/on-phone-demo/platform.html</loc></url>
+  <url><loc>https://web246.github.io/on-phone-demo/home/</loc></url>
+  <url><loc>https://web246.github.io/on-phone-demo/services/</loc></url>
+  <url><loc>https://web246.github.io/on-phone-demo/coverage/</loc></url>
+  <url><loc>https://web246.github.io/on-phone-demo/book/</loc></url>
+  <url><loc>https://web246.github.io/on-phone-demo/account/</loc></url>
+  <url><loc>https://web246.github.io/on-phone-demo/contact/</loc></url>
+  <url><loc>https://web246.github.io/on-phone-demo/updates/</loc></url>
+  <url><loc>https://web246.github.io/on-phone-demo/about/</loc></url>
+  <url><loc>https://web246.github.io/on-phone-demo/careers/</loc></url>
+  <url><loc>https://web246.github.io/on-phone-demo/blog/</loc></url>
+  <url><loc>https://web246.github.io/on-phone-demo/platform/</loc></url>
+  <url><loc>https://web246.github.io/on-phone-demo/privacy/</loc></url>
+  <url><loc>https://web246.github.io/on-phone-demo/terms/</loc></url>
 </urlset>

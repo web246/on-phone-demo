@@ -1,0 +1,465 @@
+:root {
+  --member-ink: #12263a;
+  --member-navy: #18395a;
+  --member-gold: #b89b66;
+  --member-muted: #74808a;
+  --member-paper: #fbfaf7;
+  --member-line: #e4e0d7;
+}
+
+.account-body.business-body {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 50% -18%, #e8dfd0 0, transparent 48%),
+    var(--member-paper);
+  color: var(--member-ink);
+}
+
+.account-top {
+  min-height: 76px;
+  background: #fbfaf7ed;
+  border-bottom-color: var(--member-line);
+  backdrop-filter: blur(14px);
+}
+
+.account-top .brand-logo {
+  width: 156px;
+  height: 54px;
+  object-fit: contain;
+}
+
+.account-top nav > a:not(.btn) {
+  color: #536576;
+  font-size: 9px;
+}
+
+.account-shell {
+  width: min(1120px, calc(100% - 40px));
+  padding-top: 48px;
+}
+
+.account-intro h1 {
+  color: var(--member-ink);
+  font-size: clamp(44px, 6vw, 68px);
+  letter-spacing: -.035em;
+}
+
+.account-intro > p {
+  color: var(--member-muted);
+  font-size: 14px;
+}
+
+.account-choice,
+.individual-account-panel,
+.customer-dashboard,
+.business-panel,
+.business-auth-card,
+.business-pending {
+  border-color: var(--member-line);
+  border-radius: 14px;
+  box-shadow: 0 18px 50px #12263a0d;
+}
+
+.account-choice {
+  position: relative;
+  overflow: hidden;
+  padding: 29px;
+  background: linear-gradient(145deg, #fff 50%, #faf8f3);
+}
+
+.account-choice:after {
+  position: absolute;
+  right: -52px;
+  bottom: -96px;
+  width: 210px;
+  height: 210px;
+  border: 1px solid #b89b6624;
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+.account-choice h2,
+.individual-copy h2,
+.business-intro h2 {
+  color: var(--member-ink);
+}
+
+.account-choice > p {
+  min-height: 43px;
+}
+
+.account-choice ul {
+  min-height: 73px;
+  color: #526170;
+}
+
+.account-choice .btn,
+.account-form .btn,
+.account-history-head .btn {
+  min-height: 46px;
+  border-radius: 7px;
+  letter-spacing: .01em;
+}
+
+.account-choice .btn-primary,
+.account-form .btn-primary,
+.account-history-head .btn-primary {
+  background: var(--member-navy);
+  border-color: var(--member-navy);
+}
+
+.business-choice {
+  border-top-color: var(--member-gold);
+}
+
+.business-choice li:before {
+  color: var(--member-gold);
+}
+
+.business-choice .btn-outline,
+.business-form .admin-button,
+.business-head-actions .admin-button:not(.secondary) {
+  background: var(--member-navy);
+  border-color: var(--member-navy);
+}
+
+.individual-account-panel {
+  gap: 42px;
+  margin: 28px 0;
+  padding: 30px;
+  background: #fff;
+}
+
+.individual-auth-card {
+  padding: 22px;
+  border-color: var(--member-line);
+  border-radius: 10px;
+  background: #fbfaf8;
+}
+
+.account-form input,
+.business-form input,
+.business-form select,
+.business-form textarea {
+  min-height: 43px;
+  border-color: #d9d5cc;
+  border-radius: 7px;
+  background: #fff;
+  color: var(--member-ink);
+  font-size: 12px;
+}
+
+.account-form input:focus,
+.business-form input:focus,
+.business-form select:focus,
+.business-form textarea:focus {
+  border-color: var(--member-gold);
+  outline: 3px solid #b89b6624;
+}
+
+.member-business-entry {
+  max-width: 100%;
+  margin: 28px 0;
+  padding: 30px;
+  align-items: center;
+  gap: 46px;
+  border: 1px solid var(--member-line);
+  border-radius: 14px;
+  background: linear-gradient(145deg, #f3efe6, #fbfaf7 70%);
+  box-shadow: 0 18px 50px #12263a0b;
+}
+
+.member-business-entry .business-intro {
+  padding: 0;
+}
+
+.member-business-entry .business-intro h2 {
+  margin: 12px 0;
+  font: 600 clamp(34px, 4vw, 48px)/.98 "Cormorant Garamond", Georgia, serif;
+  letter-spacing: -.025em;
+}
+
+.member-business-entry .business-intro > p:not(.eyebrow) {
+  color: #677482;
+  font-size: 12px;
+}
+
+.member-business-entry .business-intro ul {
+  color: #435568;
+  font-size: 11px;
+}
+
+.member-business-entry .business-intro li:before {
+  color: var(--member-gold);
+}
+
+.business-auth-card {
+  padding: 24px;
+  background: #fff;
+}
+
+.business-auth-tabs {
+  background: #f1eee7;
+}
+
+.business-auth-tabs button {
+  min-height: 39px;
+  color: #697887;
+  font-size: 9px;
+}
+
+.business-auth-tabs button.active {
+  color: var(--member-ink);
+  box-shadow: 0 2px 8px #12263a12;
+}
+
+.business-form h2 {
+  color: var(--member-ink);
+  font-size: 29px;
+}
+
+.business-form label {
+  color: #566777;
+  font-size: 10px;
+}
+
+.business-form .admin-button,
+.business-head-actions .admin-button {
+  min-height: 42px;
+  border-radius: 7px;
+  font-size: 10px;
+}
+
+.business-dashboard {
+  margin: 16px 0 42px;
+  padding: 30px;
+  border: 1px solid var(--member-line);
+  border-radius: 16px;
+  background: linear-gradient(180deg, #fff, #fcfbf8);
+  box-shadow: 0 20px 60px #12263a11;
+}
+
+.business-dashboard-head {
+  align-items: center;
+  margin-bottom: 25px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--member-line);
+}
+
+.business-dashboard-head h1 {
+  margin: 7px 0 4px;
+  color: var(--member-ink);
+  font-size: clamp(34px, 4vw, 46px);
+}
+
+.business-dashboard-head .eyebrow,
+.business-panel-heading .eyebrow {
+  color: #9a8050;
+}
+
+.business-dashboard-head .muted {
+  color: var(--member-muted);
+  font-size: 11px;
+}
+
+.business-head-actions .admin-button.secondary {
+  border-color: #d9d5cc;
+  background: #fff;
+  color: #45596c;
+}
+
+.business-metrics {
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.business-metric {
+  min-height: 91px;
+  padding: 18px;
+  border-color: var(--member-line);
+  border-radius: 11px;
+  background: linear-gradient(145deg, #fff, #f9f7f2);
+}
+
+.business-metric span {
+  color: #7f898f;
+  font-size: 8px;
+}
+
+.business-metric b {
+  color: var(--member-ink);
+  font-size: 28px;
+}
+
+.business-grid {
+  gap: 16px;
+}
+
+.business-panel {
+  margin-bottom: 16px;
+  padding: 23px;
+  background: #fff;
+  box-shadow: 0 10px 32px #12263a08;
+}
+
+.business-panel-heading h2 {
+  color: var(--member-ink);
+  font-size: 27px;
+}
+
+.business-panel-heading > p:last-child {
+  color: var(--member-muted);
+  font-size: 11px;
+  line-height: 1.65;
+}
+
+.business-list-panel {
+  padding: 22px;
+}
+
+.business-list-panel .admin-table-wrap {
+  border: 1px solid #ece8e0;
+  border-radius: 9px;
+}
+
+.business-list-panel table {
+  min-width: 740px;
+}
+
+.business-list-panel th {
+  background: #f7f5ef;
+  color: #7b725f;
+  font-size: 8px;
+  letter-spacing: .08em;
+}
+
+.business-list-panel td {
+  color: #425366;
+  font-size: 10px;
+}
+
+.business-status {
+  padding: 6px 9px;
+  border-radius: 20px;
+  font-size: 8px;
+}
+
+.customer-dashboard {
+  padding: 30px;
+  background: linear-gradient(180deg, #fff, #fcfbf8);
+}
+
+.customer-dashboard-head {
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--member-line);
+}
+
+.customer-dashboard-head h2 {
+  color: var(--member-ink);
+  font-size: 38px;
+}
+
+.account-history-head h3 {
+  color: var(--member-ink);
+  font-size: 27px;
+}
+
+.account-history-wrap {
+  border-color: #e8e4dc;
+  border-radius: 9px;
+}
+
+.account-history th {
+  background: #f7f5ef;
+  color: #7b725f;
+}
+
+.account-history td {
+  font-size: 10px;
+}
+
+.account-history a {
+  display: inline-flex;
+  min-height: 34px;
+  align-items: center;
+  color: var(--member-navy);
+  font-weight: 700;
+}
+
+.business-pending {
+  border-color: #e5dbc6;
+  background: #fbf8f0;
+}
+
+.pending-mark {
+  background: #eee5d3;
+  color: #8b7143;
+}
+
+.account-footer {
+  border-top-color: var(--member-line);
+}
+
+@media (max-width: 720px) {
+  .account-shell {
+    width: calc(100% - 28px);
+    padding-top: 35px;
+  }
+
+  .account-choice {
+    padding: 23px;
+  }
+
+  .account-choice > p,
+  .account-choice ul {
+    min-height: 0;
+  }
+
+  .individual-account-panel,
+  .member-business-entry,
+  .customer-dashboard,
+  .business-dashboard {
+    padding: 18px;
+  }
+
+  .member-business-entry {
+    gap: 22px;
+  }
+
+  .business-auth-card {
+    padding: 17px;
+  }
+
+  .business-dashboard-head {
+    padding-bottom: 17px;
+  }
+
+  .business-panel {
+    padding: 17px;
+  }
+
+  .customer-dashboard-head h2 {
+    font-size: 31px;
+  }
+}
+
+@media (max-width: 480px) {
+  .account-top .brand-logo {
+    width: 134px;
+    height: 48px;
+  }
+
+  .business-metric {
+    min-height: 78px;
+    padding: 12px;
+  }
+
+  .business-metric b {
+    font-size: 23px;
+  }
+
+  .business-dashboard {
+    padding: 14px;
+  }
+}

@@ -1,0 +1,78 @@
+.rider-location-status {
+  margin: 0 0 14px;
+  padding: 11px 14px;
+  border: 1px solid #d8e5e0;
+  border-radius: 8px;
+  background: #f3f8f5;
+  color: #426d58;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.rider-location-status.error {
+  border-color: #e7cbd0;
+  background: #fbf3f4;
+  color: #8d263d;
+}
+
+.location-share-button {
+  min-width: 126px;
+  margin-top: 6px;
+  white-space: nowrap;
+}
+
+.location-share-button.is-sharing {
+  border-color: #b89b66;
+  background: #f8f4eb;
+  color: #725a2d;
+}
+
+.rider-location-controls {
+  display: grid;
+  grid-template-columns: minmax(190px, 1fr) minmax(210px, .7fr) auto;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 15px;
+  padding: 14px;
+  border: 1px solid #e6e1d7;
+  border-radius: 9px;
+  background: #fbfaf7;
+}
+
+.rider-location-controls > div {
+  display: grid;
+  gap: 4px;
+}
+
+.rider-location-controls b {
+  color: #25394c;
+  font-size: 11px;
+}
+
+.rider-location-controls span {
+  color: #78838b;
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+.rider-location-controls select {
+  min-width: 0;
+  height: 38px;
+  padding: 0 10px;
+  border: 1px solid #dfe3e6;
+  border-radius: 6px;
+  background: #fff;
+  color: #304558;
+  font-size: 10px;
+}
+
+.rider-location-controls .admin-button {
+  min-height: 38px;
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  .rider-location-controls {
+    grid-template-columns: 1fr;
+  }
+}

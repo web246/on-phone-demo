@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <base href="../"><script>(function(){var p=location.pathname;if(location.protocol!=="file:"&&p.endsWith("/index.html"))location.replace(p.slice(0,-10)+location.search+location.hash)})()</script>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071629"><meta name="description" content="Create an On-Phone Express individual customer account or choose a business account for repeat deliveries.">
+  <title>Become a Member | On-Phone Express Courier</title>
+  <link rel="icon" href="assets/onphone-express-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=20261128-5"><link rel="stylesheet" href="admin.css?v=20261128-5"><link rel="stylesheet" href="account/account.css?v=20261201-2"><link rel="stylesheet" href="business.css?v=20261201-3"><link rel="stylesheet" href="account/member-dashboard.css?v=20261201-1">
+</head>
+<body class="account-body business-body">
+  <header class="account-top">
+    <a class="brand" href="home/index.html"><img class="brand-logo" src="assets/onphone-express-logo.svg" alt="On-Phone Express Courier"></a>
+    <nav aria-label="Account navigation"><a href="services/index.html">Services</a><a href="account/index.html#business-account">Business account</a><a class="btn btn-primary" href="book/index.html">Book a delivery</a></nav>
+  </header>
+  <main class="account-shell">
+    <div id="member-entry">
+    <section class="account-intro">
+      <span class="eyebrow">BECOME A MEMBER</span>
+      <h1>Choose the account that fits you.</h1>
+      <p>One secure sign-in for personal deliveries or a business account. Choose the service that fits how you send.</p>
+      <div class="account-steps" aria-label="Customer journey"><span class="current">1. Choose account</span><span>2. Tell us about you</span><span>3. Book a delivery</span></div>
+    </section>
+    <section class="account-choices" aria-label="Choose an account type">
+      <article class="account-choice individual-choice">
+        <span class="eyebrow">PERSONAL · ONE-OFF</span><h2>Individual account</h2>
+        <p><strong>For:</strong> people sending personal parcels, documents, shopping, medicine, or the occasional errand.</p>
+        <ul><li>Keep delivery requests and history together</li><li>Track a delivery and message the delivery team</li><li>Book one-off services with saved contact details</li></ul>
+        <a class="btn btn-primary" href="account/index.html#individual-account">Create an individual account</a>
+      </article>
+      <article class="account-choice business-choice">
+        <span class="eyebrow">BUSINESS · REPEAT</span><h2>Business account</h2>
+        <p><strong>For:</strong> shops, offices, clinics and organisations with regular deliveries or planned routes.</p>
+        <ul><li>Manage one-off and recurring delivery requests</li><li>Keep business order history and conversations together</li><li>Management approval required before business orders</li></ul>
+        <a class="btn btn-outline" href="account/index.html#business-account">Create a business account</a>
+      </article>
+    </section>
+    <section class="individual-account-panel" id="individual-account">
+      <div class="individual-copy"><span class="eyebrow">INDIVIDUAL CUSTOMER</span><h2>Your delivery details, in one place.</h2><p>We use your name and phone number to identify your customer account. Book while signed in to see delivery history and private tracking links here.</p><p class="account-privacy">Your account is protected by sign-in. Never share your password or private tracking links.</p><a class="text-link" href="privacy/index.html">Read the privacy notice</a></div>
+      <div class="individual-auth-card">
+        <p id="account-setup-note" class="account-setup-note hidden" role="status">Online sign-up is temporarily unavailable. You can still <a href="book/index.html">book as a guest</a> or contact dispatch.</p>
+        <div class="account-mode-tabs" role="tablist" aria-label="Individual account access">
+          <button type="button" class="active" id="signup-tab" role="tab" aria-selected="true" aria-controls="individual-signup">Create account</button>
+          <button type="button" id="login-tab" role="tab" aria-selected="false" aria-controls="individual-login">Sign in</button>
+        </div>
+        <form id="individual-signup" class="account-form" aria-labelledby="signup-tab">
+          <h2>Create your individual account</h2>
+          <label for="customer-name">Full name</label><input id="customer-name" name="full_name" maxlength="120" required autocomplete="name" placeholder="Your name">
+          <label for="customer-phone">Phone number</label><input id="customer-phone" name="phone" type="tel" maxlength="40" required autocomplete="tel" placeholder="+254 …">
+          <label for="customer-email">Email address</label><input id="customer-email" name="email" type="email" required autocomplete="email" placeholder="you@example.com">
+          <label for="customer-password">Password</label><input id="customer-password" name="password" type="password" minlength="8" required autocomplete="new-password" placeholder="At least 8 characters">
+          <button class="btn btn-primary" type="submit">Create individual account</button>
+          <p class="account-message" id="signup-message" role="status" aria-live="polite"></p>
+        </form>
+        <form id="individual-login" class="account-form hidden" aria-labelledby="login-tab">
+          <h2>Welcome back</h2><p>Sign in to see your recent delivery requests.</p>
+          <label for="login-email">Email address</label><input id="login-email" name="email" type="email" required autocomplete="username">
+          <label for="login-password">Password</label><input id="login-password" name="password" type="password" required autocomplete="current-password">
+          <button class="btn btn-primary" type="submit">Sign in to your account</button>
+          <p class="account-message" id="login-message" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+    <section id="business-account" class="business-auth-layout member-business-entry">
+      <div class="business-intro"><p class="eyebrow">FOR SHOPS, OFFICES & ORGANISATIONS</p><h2>More deliveries.<br>Less retyping.</h2><p>Create a business login and request account approval in one step. Once approved, save delivery details, schedule repeat routes, and manage delivery history from your business workspace.</p><ul><li>One place for requests and delivery conversations</li><li>One-off bookings and weekly or monthly routes</li><li>Management reviews new business requests</li></ul><p class="business-optional">Need a personal account instead? <a href="account/index.html#individual-account">Choose an individual account.</a></p></div>
+      <div id="business-auth" class="business-auth-card">
+        <div class="business-auth-tabs"><button type="button" class="active" data-auth-mode="signup">Create business account</button><button type="button" data-auth-mode="login">Business sign in</button></div>
+        <form id="business-signup" class="business-form"><h2>Business account</h2><p class="muted">Your login is created now. Management approval is needed before placing business orders. <a href="privacy/index.html">Privacy notice</a>.</p><label>Company name<input name="company_name" maxlength="160" required placeholder="Your company"></label><label>Your name<input name="contact_name" maxlength="120" required placeholder="Account contact"></label><label>Business phone<input name="contact_phone" type="tel" maxlength="40" required autocomplete="tel" placeholder="+254 …"></label><label>Work email<input name="email" type="email" required autocomplete="email" placeholder="you@company.com"></label><label>Password<input name="password" type="password" minlength="8" required autocomplete="new-password" placeholder="At least 8 characters"></label><button class="admin-button" type="submit">Create business account <span>→</span></button><p id="business-signup-message" role="status" aria-live="polite"></p></form>
+        <form id="business-login" class="business-form hidden"><h2>Welcome back</h2><p class="muted">Sign in to manage your business deliveries.</p><label>Email<input name="email" type="email" required autocomplete="username"></label><label>Password<input name="password" type="password" required autocomplete="current-password"></label><button class="admin-button" type="submit">Sign in <span>→</span></button><p id="business-login-message" role="status" aria-live="polite"></p></form>
+      </div>
+    </section>
+    <p class="guest-booking-note">Prefer not to create an account? <a href="book/index.html">Book a delivery as a guest</a> or <a href="contact/index.html">contact dispatch</a>.</p>
+    </div>
+    <section id="customer-dashboard" class="customer-dashboard hidden" aria-live="polite">
+      <header class="customer-dashboard-head"><div><span class="eyebrow">YOUR INDIVIDUAL ACCOUNT</span><h2 id="customer-welcome">Your deliveries</h2><p id="customer-contact"></p></div><button id="customer-signout" class="btn btn-outline" type="button">Sign out</button></header>
+      <div class="account-dashboard-message" id="dashboard-message" role="status"></div>
+      <div class="account-history-head"><div><span class="eyebrow">YOUR DELIVERY DESK</span><h3>Delivery history</h3><p>Track progress, open the secure delivery link, or message the delivery team.</p></div><a class="btn btn-primary" href="book/index.html">Book a delivery</a></div>
+      <div class="account-history-wrap"><table class="account-history"><thead><tr><th>Tracking number</th><th>Pickup → drop-off</th><th>Service</th><th>Status</th><th>Requested</th><th>Track & message</th></tr></thead><tbody id="customer-deliveries"></tbody></table></div>
+    </section>
+    <section id="business-dashboard" class="business-dashboard hidden" aria-live="polite">
+      <header class="business-dashboard-head"><div><p class="eyebrow">BUSINESS DELIVERY DESK</p><h1 id="business-title">Your deliveries</h1><p id="business-subtitle" class="muted">Your orders and planned routes in one place.</p></div><div class="business-head-actions"><button id="business-refresh" class="admin-button secondary" type="button">↻ Refresh</button><button id="business-signout" class="admin-button secondary" type="button">Sign out</button></div></header>
+      <div id="business-notice" role="status" aria-live="polite"></div>
+      <section id="business-pending" class="business-pending hidden"><span class="pending-mark">✓</span><h2>Your request is with the On-Phone team.</h2><p>Management will confirm your business account and any agreed terms. Your request remains linked to this login.</p></section>
+      <div id="business-active" class="hidden">
+        <div class="business-metrics" id="business-metrics"></div>
+        <section class="business-grid">
+          <article class="business-panel"><div class="business-panel-heading"><p class="eyebrow">NEW REQUEST</p><h2>Book a service</h2><p>Dispatch confirms scope, rates, and availability before accepting a request.</p></div><form id="business-order-form" class="business-form compact-form"><label>Recipient or contact name<input name="recipient_name" required></label><label>Recipient or contact phone<input name="recipient_phone" type="tel" required></label><label>Pickup or task start<input name="pickup" required></label><label>Delivery or task destination<input name="dropoff" required></label><label>Service<select name="service"><option>Bike Rapid</option><option>Direct Same-Day</option><option>Van Secure</option><option>Document collection or exchange</option><option>Food and grocery delivery</option><option>Shopping and office errands</option><option>Medicine delivery</option></select></label><label>Item or task type<select name="package_type"><option>Document</option><option>Small parcel</option><option>Food or groceries</option><option>Shopping or office errand</option><option>Medicine</option><option>Equipment or bulk freight</option><option>Other</option></select></label><label>Schedule for (optional)<input name="scheduled_at" type="datetime-local"></label><label>Service and hand-off details<textarea name="package_details" maxlength="2000" placeholder="Add useful hand-off details. Never enter payment credentials."></textarea></label><button class="admin-button" type="submit">Send delivery request</button></form></article>
+          <article class="business-panel"><div class="business-panel-heading"><p class="eyebrow">REPEAT ROUTES</p><h2>Schedule a recurring delivery</h2><p>Each scheduled job goes to dispatch for a quote and rider assignment.</p></div><form id="recurring-form" class="business-form compact-form"><label>Schedule name<input name="plan_name" required placeholder="e.g. Weekly stock run"></label><label>Recipient name<input name="recipient_name" required></label><label>Recipient phone<input name="recipient_phone" type="tel" required></label><label>Pickup<input name="pickup" required></label><label>Drop-off<input name="dropoff" required></label><label>Frequency<select name="frequency"><option value="weekly">Every week</option><option value="monthly">Every month</option></select></label><label>First delivery date and time<input name="next_run_at" type="datetime-local" required></label><label>Service<select name="service"><option>Bike Rapid</option><option>Direct Same-Day</option><option>Van Secure</option><option>Parcel delivery</option><option>Document collection or exchange</option><option>Food and grocery delivery</option><option>Shopping and office errands</option><option>Medicine delivery</option></select></label><label>Package or task type<select name="package_type"><option>Small parcel</option><option>Document</option><option>Food or groceries</option><option>Shopping or office errand</option><option>Medicine</option><option>Equipment or bulk freight</option><option>Other</option></select></label><label>Package details<textarea name="package_details" maxlength="2000"></textarea></label><button class="admin-button" type="submit">Save recurring schedule</button></form></article>
+        </section>
+        <section class="business-panel business-list-panel"><div class="business-panel-heading"><p class="eyebrow">ORDER HISTORY</p><h2>Your deliveries</h2></div><div class="admin-table-wrap"><table><thead><tr><th>Tracking number</th><th>Destination</th><th>Scheduled</th><th>Status</th><th>Assigned rider</th><th>Tracking</th><th>Conversation</th></tr></thead><tbody id="business-orders"></tbody></table></div></section>
+        <section class="business-panel business-list-panel"><div class="business-panel-heading"><p class="eyebrow">REPEAT ROUTES</p><h2>Saved schedules</h2></div><div class="admin-table-wrap"><table><thead><tr><th>Schedule</th><th>Route</th><th>Frequency</th><th>Next run</th><th>Rate</th><th>Status</th><th></th></tr></thead><tbody id="business-plans"></tbody></table></div></section>
+      </div>
+    </section>
+  </main>
+  <dialog id="business-chat" class="admin-dialog chat-dialog"><section><div class="panel-heading"><div><p class="eyebrow">DELIVERY CONVERSATION</p><h2 id="business-chat-heading">Message dispatch and rider</h2></div><button type="button" class="close-dialog" aria-label="Close">×</button></div><div id="business-chat-messages" class="chat-messages" aria-live="polite"></div><form id="business-chat-form" class="chat-form"><textarea name="body" maxlength="2000" required placeholder="Add a hand-off detail or ask a delivery question"></textarea><input name="callback_phone" type="tel" maxlength="40" placeholder="Alternate callback number (optional)"><button class="admin-button" type="submit">Send message</button></form></section></dialog>
+  <footer class="account-footer"><a href="home/index.html">On-Phone Express</a><span>Dispatch confirms price and availability before accepting a request.</span><a href="terms/index.html">Terms</a><a href="privacy/index.html">Privacy</a></footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase/config.js"></script>
+  <script src="account.js?v=20261201-3"></script><script src="business.js?v=20261201-3"></script>
+</body>
+</html>

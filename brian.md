@@ -1,5 +1,7 @@
 # On-Phone Express Courier: how the business and website fit together
 
+> **Implementation update:** the project now includes a Supabase operations backend, staff dashboard, customer delivery chat and tracking, arrival notices, and an optional approved business portal with recurring schedules. Apply `supabase/customer-business-portal.sql` after the base schema and security patch. See `README.md` for setup. Customer browser alerts require the tracking page to remain open; email/SMS providers are not configured.
+
 ## The business in plain language
 
 On-Phone Express Courier moves documents, parcels, stock and other suitable goods for people and organisations in Nairobi. A customer has something at one place and needs it to reach someone at another. On-Phone matches the job to an appropriate delivery service, confirms the route and price, arranges collection, and completes the hand-off.
@@ -67,11 +69,11 @@ The site cannot guarantee search rankings or a number of new customers. It creat
 
 ## What is working in this website now
 
-This project is a static website made with HTML, CSS and browser JavaScript. It includes pages for home, services, coverage, booking, updates, contact and a demo operations workspace. It uses the existing logo and local courier photographs and has a mobile layout.
+The customer-facing site is built with HTML, CSS and browser JavaScript. Supabase provides the database and staff authentication; the operational pages are `admin.html`, `track.html` and the optional `business.html` portal. It uses the existing logo and local courier photographs and has a mobile layout.
 
-The public booking page validates fields in the browser and prepares a WhatsApp message containing the details. **The customer must still send the WhatsApp message; that request does not enter the demo operations workspace.**
+When Supabase is configured, the public booking page saves a delivery centrally and returns a private tracking link. Before project setup, the page offers the existing WhatsApp handoff and does not claim a request was saved.
 
-The demo workspace is a separate, working simulation. You can create one customer request or several business requests, import sample orders from CSV, confirm a request as dispatch, assign a sample rider, advance rider statuses, look up a reference, and see counts in the management view. Those roles share fictional sample records saved in this browser's local storage. The reset button restores the starting examples. This is useful for demonstrating the intended workflow but it is not a secure multi-user service: it has no logins, company database, real customer data, messages, payment processing or GPS.
+The demo workspace remains a separate, working simulation. Its sample records are fictional and stored in the current browser. Use the staff dashboard for real operational records after Supabase setup. Staff can review and quote deliveries, assign riders, chat on delivery records, update delivery status, approve business accounts, record received payments, maintain a rider directory and enter expenses. Customers use a private link to see the assigned rider, track status, message the team and receive a browser arrival alert while the page is open. No payment provider, email/SMS service or GPS is connected.
 
 ### Try the end-to-end demo
 
@@ -83,26 +85,23 @@ The demo workspace is a separate, working simulation. You can create one custome
 6. Choose **Business** to prepare several deliveries at once or import the downloadable CSV template. The preview reports valid rows and errors before you import.
 7. Use **Reset demo data** to restore the original fictional examples.
 
-The demo records are shared only between these role views in the same browser. Clearing browser storage also clears the changes.
+The demo records are shared only between these role views in the same browser. Clearing browser storage also clears the changes. Live operational records are stored in Supabase under row-level policies.
 
 The quote area now asks the customer to request a route quote. This is deliberate: the project contained exact sample prices, delivery windows and weight limits, but the supplied business description did not confirm them. Dispatch should provide actual rates, timing, capacity, service area, business terms, address, phone numbers and hours before those claims are published as facts.
 
-## What needs to be built before this is an operating system
+## Current setup and next improvements
 
-The prompt’s backend architecture section ends mid-sentence in the supplied file. It proposes a frontend, Supabase/PostgreSQL, secure role-based authentication, file storage, hosting, payments and notifications, but the rest of that section was not included. The current project itself has no backend, database, login, admin dashboard, rider portal, bulk CSV booking, live customer tracking, payment gateway or automated messaging.
+The project uses Supabase/PostgreSQL, role-based staff access, private tracking, delivery chat, business signup and approval, order scheduling and Supabase Cron. Apply the new migration to enable those features. Arrival alerts work in an open browser page; reliable off-page alerts require an email, SMS, or push delivery service.
 
 To make the full system real, the next stages would be:
 
-1. Confirm the company’s actual service areas, approved rate rules, capacity, operating hours, restrictions, contact details, cancellation rules and business-account terms.
-2. Choose and configure a backend and database. Supabase/PostgreSQL could fit the existing static frontend, but it requires an owner-controlled project, secure configuration and careful access policies.
-3. Build and test role-based access for customer, business, rider and administrator. A business must see only its own records; a rider must see only assigned jobs; management-only actions must be protected.
-4. Store bookings, status history, assignments, business approvals, rates and payment records centrally. Protect personal information and define retention and backup practices.
-5. Add a dispatch workflow, rider mobile screens, real status updates, proof-of-delivery uploads, and a customer tracking lookup that reveals only authorised information.
-6. Add bulk order import with a downloadable template, validation and clear error messages before creating jobs.
-7. Integrate SMS, WhatsApp or email only through an approved provider and a server-side service. Do not put provider secrets in public browser code.
-8. Integrate M-Pesa or another payment provider only after the business selects a provider and trusted server-side verification is implemented. Never treat a button click as a confirmed payment.
-9. Build reports from actual records. Show recorded revenue separately from payments received, outstanding invoices and profit. Profit needs expense records.
-10. Review security, privacy, access, error handling and backups; test the full customer-to-rider-to-payment journey; then deploy through an owner-approved hosting account.
+1. Apply `supabase/customer-business-portal.sql` and confirm the recurring-delivery Cron job runs in Supabase.
+2. Confirm service areas, rate rules, capacity, hours, restrictions, cancellation rules and business-account terms before treating the website as a quote or service guarantee.
+3. Decide data retention and backup practices. Review account access periodically and remove access when staff leave.
+4. Add an approved notification provider if customers need email or SMS alerts when the tracking page is closed. Keep provider secrets server-side.
+5. Select a payment provider and implement verified payment callbacks before accepting online payments. The dashboard currently records payments staff confirm as received.
+6. Consider proof-of-delivery uploads, photo/signature retention, rider mobile refinements, and live business CSV imports after the current workflow is in use.
+7. Review privacy, security, access and backups, then publish through an owner-controlled hosting account.
 
 ## A practical Google Business Profile checklist
 

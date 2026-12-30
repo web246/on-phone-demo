@@ -1,0 +1,66 @@
+.account-body{min-height:100vh;background:#f4f1eb;color:#17283a}
+.account-top{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:82px;padding:0 max(28px,calc((100vw - 1180px)/2));background:#f4f1eb;border-bottom:1px solid #123f7822}
+.account-top .brand-logo{width:190px;height:68px}
+.account-top nav{display:flex;align-items:center;gap:23px}
+.account-top nav>a:not(.btn){color:#29485f;font:500 9px var(--mono);letter-spacing:.11em;text-transform:uppercase}
+.account-top nav .btn{min-height:42px}
+.account-shell{width:min(1120px,calc(100% - 40px));margin:0 auto;padding:54px 0 70px}
+.account-intro{max-width:760px;margin:0 auto 34px;text-align:center}
+.account-intro .eyebrow,.account-choice .eyebrow,.individual-copy .eyebrow,.customer-dashboard .eyebrow{justify-content:center}
+.account-intro h1{margin:12px 0;color:#142c43;font-size:clamp(46px,6vw,72px);line-height:.98}
+.account-intro>p{max-width:620px;margin:0 auto;color:#687888;font-size:15px}
+.account-steps{display:flex;justify-content:center;flex-wrap:wrap;gap:7px;margin-top:24px}
+.account-steps span{padding:8px 11px;border:1px solid #d6dde3;border-radius:20px;color:#798693;font:500 8px var(--mono);letter-spacing:.04em}
+.account-steps .current{border-color:#a5163266;color:#8f1b35;background:#a516320b}
+.account-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.account-choice{padding:28px;border:1px solid #dce2e7;border-top:3px solid #a51632;border-radius:8px;background:#fff;box-shadow:0 12px 32px #16283b0a}
+.business-choice{border-top-color:#123f78}
+.account-choice .eyebrow,.individual-copy .eyebrow{justify-content:flex-start}
+.account-choice h2,.individual-copy h2{margin:12px 0 8px;color:#20364b;font:600 32px/1.05 var(--display)}
+.account-choice>p,.individual-copy>p{max-width:510px;color:#697887;font-size:12px;line-height:1.75}
+.account-choice ul{display:grid;gap:7px;margin:19px 0 22px;padding:0;list-style:none;color:#405163;font-size:11px}
+.account-choice li:before{content:"✓";margin-right:9px;color:#a51632}
+.business-choice li:before{color:#123f78}
+.account-choice .btn{width:100%;color:#fff}
+.business-choice .btn-outline{background:#123f78}
+.account-choice .btn:hover{color:#fff}
+.individual-account-panel{display:grid;grid-template-columns:minmax(0,.9fr) minmax(340px,1fr);align-items:start;gap:48px;margin:35px 0;padding:34px;border:1px solid #dce2e7;border-radius:8px;background:#fff}
+.individual-copy h2{font-size:38px}
+.individual-copy .account-privacy{margin:19px 0 8px;padding:13px;border-left:2px solid #a51632;background:#f8f5f2}
+.individual-copy .text-link{color:#123f78;font-size:11px}
+.individual-auth-card{padding:20px;border:1px solid #e4e8eb;border-radius:7px;background:#fbfcfd}
+.account-mode-tabs{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-bottom:20px;padding:4px;border-radius:5px;background:#edf0f3}
+.account-setup-note{margin:0 0 14px;padding:11px;border-left:2px solid #a51632;background:#f8f3f1;color:#667686;font-size:10px;line-height:1.6}
+.account-setup-note a{color:#123f78;text-decoration:underline;text-underline-offset:2px}
+.account-mode-tabs button{min-height:37px;border:0;border-radius:4px;background:transparent;color:#637282;font-size:10px;cursor:pointer}
+.account-mode-tabs button.active{background:#fff;color:#8d1c35;box-shadow:0 1px 5px #16283b10}
+.account-mode-tabs button:focus-visible,.account-form input:focus-visible{outline:3px solid #5793d0;outline-offset:2px}
+.account-form{display:grid;gap:8px}
+.account-form h2{margin:0;color:#26394d;font:600 25px var(--display)}
+.account-form>p:not(.account-message){margin:0;color:#71808e;font-size:11px}
+.account-form label{margin-top:5px;color:#506173;font-size:10px;font-weight:600}
+.account-form input{width:100%;min-height:43px;padding:10px 12px;border:1px solid #d9e0e6;border-radius:4px;background:#fff;color:#1d3044;font:400 13px var(--sans)}
+.account-form .btn{width:100%;min-height:45px;margin-top:8px}
+.account-message{min-height:18px;margin:1px 0;color:#495f73;font-size:11px;line-height:1.6}
+.account-message.error,.account-dashboard-message.error{color:#9e1d38}
+.customer-dashboard{margin:36px 0;padding:27px;border:1px solid #dce2e7;border-radius:8px;background:#fff}
+.customer-dashboard-head,.account-history-head{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.customer-dashboard-head .eyebrow{justify-content:flex-start}
+.customer-dashboard-head h2{margin:7px 0 2px;color:#20364b;font:600 35px var(--display)}
+.customer-dashboard-head p,.account-history-head p{margin:0;color:#71808e;font-size:11px}
+.customer-dashboard-head .btn{min-height:40px;color:#26415a;border-color:#cdd7df;background:#fff}
+.account-dashboard-message{min-height:18px;margin:15px 0;color:#526477;font-size:11px}
+.account-history-head{margin:18px 0 13px}
+.account-history-head h3{margin:0 0 3px;color:#26394d;font:600 24px var(--display)}
+.account-history-wrap{overflow:auto;border:1px solid #e1e6ea;border-radius:5px}
+.account-history{width:100%;min-width:720px;border-collapse:collapse}
+.account-history th,.account-history td{padding:12px;text-align:left;border-bottom:1px solid #e9edf0;color:#405163;font-size:10px}
+.account-history th{color:#607386;background:#f6f8f9;font:500 8px var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.account-history tr:last-child td{border-bottom:0}
+.account-history a{color:#123f78;text-decoration:underline;text-underline-offset:2px}
+.account-history .status{color:#8f1b35;text-transform:capitalize}
+.account-history .empty{text-align:center;color:#71808e}
+.guest-booking-note{margin:22px 0 0;text-align:center;color:#697887;font-size:12px}
+.guest-booking-note a,.account-footer a{color:#123f78;text-decoration:underline;text-underline-offset:3px}
+.account-footer{display:flex;justify-content:center;flex-wrap:wrap;gap:20px;padding:20px 24px;border-top:1px solid #dfe4e8;color:#71808e;font-size:10px}
+@media(max-width:720px){.account-top{min-height:70px;padding:0 15px}.account-top .brand-logo{width:150px;height:56px}.account-top nav{gap:9px}.account-top nav>a:not(.btn){display:none}.account-top nav .btn{min-height:39px;padding:0 12px;font-size:8px}.account-shell{width:calc(100% - 28px);padding:37px 0 52px}.account-intro{margin-bottom:23px}.account-intro h1{font-size:48px}.account-intro>p{font-size:13px}.account-steps{gap:5px}.account-steps span{padding:7px 8px;font-size:7px}.account-choices{grid-template-columns:1fr;gap:10px}.account-choice{padding:22px}.account-choice h2{font-size:28px}.individual-account-panel{grid-template-columns:1fr;gap:18px;margin:20px 0;padding:19px}.individual-copy h2{font-size:32px}.individual-auth-card{padding:15px}.customer-dashboard{padding:17px}.customer-dashboard-head,.account-history-head{align-items:flex-start;flex-direction:column}.customer-dashboard-head .btn,.account-history-head .btn{width:100%}.customer-dashboard-head h2{font-size:30px}.account-footer{gap:11px;padding:16px 10px;font-size:9px}.account-footer span{flex-basis:100%;text-align:center}}
